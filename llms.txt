@@ -1,0 +1,10 @@
+# Detecting a transient quantum signal
+
+A short classical trigger and a logarithmic quantum memory suffice to catch a qubit burst anywhere in a long stream. They attain the same Gaussian error curve as the best joint measurement, including when the burst state is unknown.
+
+README.md — result and reproduction command
+science/results.md — Detection at an unknown time
+science/analysis.md — Why neither timing nor classical feedback beats the bounds
+references/README.md — antecedents and boundaries
+learning/README.md — educational source, worked bridge and 30 milestones
+verification/check.py — finite checks only
