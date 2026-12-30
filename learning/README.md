@@ -45,3 +45,9 @@ Each row builds on the previous one. The first 12 steps connect the source to th
 | M30 | What is optimal here? | Separate detection, timing and delay objectives. |
 
 [Theorem](../science/results.md) · [Why neither timing nor classical feedback beats the bounds](../science/analysis.md) · [Reproduction](../README.md)
+
+## Detecting a burst with fixed quantum memory
+
+Use [John Watrous, *The Theory of Quantum Information* (2018)](https://cs.uwaterloo.ca/~watrous/TQI/TQI.pdf), Theorem 5.35 and §7.1.1 alongside the existing milestones. For m fresh qubits compare the false-alarm allowance with the relative entropy of the signal. Why does a fixed loss in the divergence per arrival rule out even one-half acceptance?
+
+[Work through the argument](../science/fixed-memory-bursts.md).

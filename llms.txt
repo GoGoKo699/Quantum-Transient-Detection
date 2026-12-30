@@ -8,3 +8,6 @@ science/analysis.md — Why neither timing nor classical feedback beats the boun
 references/README.md — antecedents and boundaries
 learning/README.md — educational source, worked bridge and 30 milestones
 verification/check.py — finite checks only
+
+Detecting a burst with fixed quantum memory — science/fixed-memory-bursts.md
+For ρ = diag(0.8,0.2) and σ = (I+0.4X)/2, false alarm at most exp(−mD(σ‖ρ)−m^(1/3)) forces acceptance of σ to decay exponentially at every fixed quantum memory dimension. A retained qubit already loses information over four arrivals.

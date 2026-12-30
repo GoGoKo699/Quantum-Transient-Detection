@@ -18,6 +18,14 @@ Python 3.10+ sums exact spin-sector probabilities in floating point for backgrou
 python3 verification/check.py
 ```
 
+## Detecting a burst with fixed quantum memory
+
+For ρ = diag(0.8,0.2) and σ = (I+0.4X)/2, false alarm at most exp(−mD(σ‖ρ)−m^(1/3)) forces acceptance of σ to decay exponentially at every fixed quantum memory dimension. A retained qubit already loses information over four arrivals.
+
+The rare-event test fixes the divergence per arrival needed to accept a burst with appreciable probability. See also [Schur-Sampling-Memory](https://github.com/GoGoKo699/Schur-Sampling-Memory). The symmetric subspace reveals what an instrument with a small quantum output loses, even when its classical labels are unrestricted.
+
+[Result and argument](science/fixed-memory-bursts.md) · [Reproducible checks](verification/check_fixed_memory_bursts.py)
+
 ## Purpose and contact
 
 This repository serves as a record of the work and a guide for the author’s self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).
