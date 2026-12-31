@@ -59,3 +59,7 @@ The resulting ordered characteristic function before centering is
 Inside the brackets the linear coefficient in $`iu/\sqrt l`$ is D and the quadratic coefficient is $`(D^2+V)/2`$ by cyclicity and commutation with σ of its logarithm. Bounded logarithms give a cubic remainder. Centering at lD now gives convergence to a normal law with variance V after division by $`\sqrt l`$. The pilot and threshold overheads are negligible on this scale. This proves the desired upper bound.
 
 [Why neither timing nor classical feedback beats the bounds](analysis.md) · [Sources](../references/README.md) · [Overview](../README.md)
+
+## The detection curve for several hidden bursts
+
+For b separated bursts of fixed multiplicity, the optimal sum of false alarm and worst-case miss converges to the bth power of the single-burst Gaussian error, even against unrestricted joint measurements. See the [derivation and assumptions](several-bursts.md).

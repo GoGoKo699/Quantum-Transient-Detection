@@ -51,3 +51,9 @@ Each row builds on the previous one. The first 12 steps connect the source to th
 Use [John Watrous, *The Theory of Quantum Information* (2018)](https://cs.uwaterloo.ca/~watrous/TQI/TQI.pdf), Theorem 5.35 and §7.1.1 alongside the existing milestones. For m fresh qubits compare the false-alarm allowance with the relative entropy of the signal. Why does a fixed loss in the divergence per arrival rule out even one-half acceptance?
 
 [Work through the argument](../science/fixed-memory-bursts.md).
+
+## The detection curve for several hidden bursts
+
+Use two separated search regions. How should the failure probabilities combine, and why is this different from treating the union as a single burst twice as long?
+
+[Starting result](../science/results.md) · [Solution](../science/several-bursts.md) · [Finite example](../verification/check_several_bursts.py)
