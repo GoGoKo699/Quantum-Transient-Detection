@@ -26,6 +26,12 @@ The rare-event test fixes the divergence per arrival needed to accept a burst wi
 
 [Result and argument](science/fixed-memory-bursts.md) · [Reproducible checks](verification/check_fixed_memory_bursts.py)
 
+## The detection curve for several hidden bursts
+
+For b separated bursts of fixed multiplicity, the optimal sum of false alarm and worst-case miss converges to the bth power of the single-burst Gaussian error, even against unrestricted joint measurements.
+
+[Proof and scope](science/several-bursts.md) · [Reproduce the calculation](verification/README.md#several-bursts)
+
 ## Purpose and contact
 
 This repository serves as a record of the work and a guide for the author’s self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).
